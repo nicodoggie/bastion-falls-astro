@@ -1,0 +1,32 @@
+version: v1
+frontmatter:
+  title: "Threads: Eastonton"
+  tags:
+    - threads
+nodes:
+  - full_text: |-
+      <Stub />
+
+      Currently, Eastonton is flooded with reformists. Many of them are Eastontons themselves.
+  - full_text: "# Locations"
+    connections:
+      - full_text: Holy Paladinate
+      - full_text: Eastonton Manor
+      - full_text: Port Ton
+      - full_text: Lunafeld
+      - full_text: Lake Bes
+  - full_text: "# People of Interest"
+    connections:
+      - full_text: Viscount Garward Eastonton
+  - full_text: "# Groups"
+    connections:
+      - full_text: "## Group A"
+        connections:
+          - full_text: Minfilia Diaz
+          - full_text: Oscar Savoy
+          - full_text: Lord Boyle Eastonton
+          - full_text: Dorothy Campbell
+      - full_text: "## Group B"
+        connections:
+          - full_text: Sir Aigral Eastonton
+          - full_text: Guillerma

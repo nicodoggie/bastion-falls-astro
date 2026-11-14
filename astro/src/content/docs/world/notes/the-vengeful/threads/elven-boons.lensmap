@@ -1,0 +1,100 @@
+version: v1
+frontmatter:
+  title: "Threads: The Elven Boons"
+  tags:
+    - threads
+nodes:
+  - full_text: |-
+      # [The Elven Boons](../../../novelty/the-elven-boons.mdx)
+
+      In the beginning, as a sign of the gratitude that the Elves gave to the natives
+      of Senera for allowing them to settle in their lands, the Elves gave these
+      native tribes considered the Eldandili, each an artifact that they deemed to fit
+      their natures and temperaments.
+    connections:
+      - full_text: "## Gems"
+        connections:
+          - full_text: "### Emerald Shield of Spring"
+            connections:
+              - full_text: Given to the tribe whose settlement is based in the Western Lowlands
+              - full_text: "#### The Five Emerald Shards"
+                connections:
+                  - full_text: |-
+                      The Shield of Spring was broken into 5 shards, and had been lost for
+                      centuries.
+                  - full_text: "Locations:"
+                    connections:
+                      - full_text: |-
+                          One shard was found under a stained glass window with an image of the Green
+                          Lord Oberon in the Battlement Inn, by Angel Rannek
+                      - full_text: In the possession of the Bishop of Rannek.
+                      - full_text: Somewhere in the Rannek Delta.
+                      - full_text: 2 in the possession of the Reformists.
+          - full_text: "### Topaz Sword of Summer"
+            connections:
+              - full_text: |-
+                  Given to the [Mabrisgralok](../../../ethnicities/hick.mdx#mabrisgralok) tribe
+                  whose settlement is based in Southern Coastal Plains
+          - full_text: "### Ruby Amulet of Fall"
+            connections:
+              - full_text: |-
+                  Given to the [Magarisok](../../../ethnicities/hick.mdx#magarisok) tribe, and
+                  was in the possession of the
+                  [Lord Malthren](../../../characters/marthur-malthren.mdx) until it was
+                  destroyed by the actions of
+                  [Lilya Bkorneblume](../../../characters/lilya-bkorneblume.mdx) and
+                  [Philippa Vertin](../../../characters/philippa-vertin.mdx)
+              - full_text: |-
+                  Its fragments were collected by the spirits within the
+                  [Surrey's Ear](../../../locations/surrey-on-the-brams.mdx#natural-watersheds),
+                  and are being reconstituted in the altar dedicated to Queen Arcadia.
+          - full_text: "### Sapphire Brooch of Winter"
+            connections:
+              - full_text: |-
+                  Given to the tribe whose settlement is based in the
+                  [Skelmark County](../../../locations/skelmark-county.mdx) area.
+              - full_text: Currently ruled by the Prince of Frost
+              - full_text: During the Draco-Giant War, it was ruled by Queen Mab
+      - full_text: "## Persons of Interest"
+        connections:
+          - full_text: "### [Angel Rannek](../../../characters/angel-rannek.mdx)"
+            connections:
+              - full_text: Currently has two shards of the Emerald Shield of Spring.
+          - full_text: "### Prospective Arch-Hag"
+            connections:
+              - full_text: Needs one of the Boons to ascend into the role of the Baba Yaga on Thera.
+              - full_text: |-
+                  Trying to make a deal with some
+                  [Reformists](../../../religions/divine-masochism/reformist/index.mdx) to
+                  retrieve one of the Boons. She already one of the shards of the Emerald Shield
+                  of Spring.
+      - full_text: "## Q & A"
+        connections:
+          - full_text: "### Why were the Elves so easily willing to part with these artifacts?"
+            connections:
+              - full_text: Perhaps they did not work as they expected when they crossed over?
+                connections:
+                  - full_text: |-
+                      This can still be true, but it wouldn't be the reason. I think they still
+                      possessed a fraction of their power, and also perhaps had strange
+                      interactions with Thera, that they actually gained new ones.
+              - full_text: Perhaps there was some kind of Fey Deal that would unlock some power?
+                connections:
+                  - full_text: |-
+                      Maybe, but I don't think that the Archfey would necessarily give them tools
+                      that would only work if the refugees were to use them as bargaining chips.
+                  - full_text: If there were this kind of effect, it was an unintended consequence.
+                  - full_text: |-
+                      Though if it were about land-use, then it could work. The issue is that since
+                      the humans eventually went to war with the elves, then any kind of Fey Deal
+                      would have been broken.
+                    connections:
+                      - full_text: "So, if a Fey Deal was broken:"
+                        connections:
+                          - full_text: could it have been the cause of the war?
+                          - full_text: |-
+                              did the artifacts stop working, break physically, or lost some powers
+                              as a result of the war?
+              - full_text: |-
+                  Perhaps the artifacts were actually actively harming the elves because of
+                  something that either happened, or because of some effect during the crossing?

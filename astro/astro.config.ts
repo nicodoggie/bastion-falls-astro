@@ -9,6 +9,7 @@ import starlight from "@astrojs/starlight";
 import { lexiconIntegration } from "@bastion-falls/astro-lexicon-integration";
 import satteriAutoImport from "@bastion-falls/satteri-auto-import";
 import satteriMarkmap from "@bastion-falls/satteri-markmap";
+import lensmap from "@lensmap/starlight";
 import kingraph from "@nicodoggie/kingraph/vite";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
@@ -153,11 +154,24 @@ export default defineConfig({
       components: {
         PageSidebar: "./src/components/PageSidebar.astro",
         Sidebar: "./src/components/starlight/Sidebar.astro",
+        TwoColumnContent: "./src/components/starlight/TwoColumnContent.astro",
       },
       plugins: [starlightAutoSidebar()],
     }),
     mdx({
       extendMarkdownConfig: true,
+    }),
+    lensmap({
+      mdx: {
+        admittedSources: [
+          fileURLToPath(
+            new URL(
+              "./src/content/docs/world/notes/the-vengeful/threads/eastonton.lensmap",
+              import.meta.url,
+            ),
+          ),
+        ],
+      },
     }),
     sitemap(),
     vscodeFrontmatterSchemas(),

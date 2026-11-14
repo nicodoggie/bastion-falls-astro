@@ -1,0 +1,63 @@
+---
+import DefaultTwoColumnContent from "@astrojs/starlight/components/TwoColumnContent.astro";
+
+const isMap = Astro.locals.starlightRoute.entry.filePath?.endsWith(".lensmap");
+---
+
+{isMap ? (
+  <div class="lensmap-columns lg:sl-flex">
+    <aside class="right-sidebar-container print:hidden">
+      <div class="right-sidebar">
+        <slot name="right-sidebar" />
+      </div>
+    </aside>
+    <div class="main-pane">
+      <slot />
+    </div>
+  </div>
+) : (
+  <DefaultTwoColumnContent>
+    <Fragment slot="right-sidebar">
+      <slot name="right-sidebar" />
+    </Fragment>
+    <slot />
+  </DefaultTwoColumnContent>
+)}
+
+<style>
+/* Map inspectors exist independently of Astro's generated heading/TOC inventory. */
+.main-pane {
+  isolation: isolate;
+  min-width: 0;
+}
+
+/* Fantasy Calendar replaces its mount with an iframe sized before later resizes. */
+.lensmap-columns :global(#fantasy-calendar-container iframe) {
+  max-width: 100%;
+}
+
+@media (min-width: 72rem) {
+  .right-sidebar-container {
+    order: 2;
+    width: max(
+      var(--sl-sidebar-width),
+      calc(
+        var(--sl-sidebar-width) +
+        (100% - var(--sl-content-width) - var(--sl-sidebar-width)) /
+        2
+      )
+    );
+    flex-shrink: 0;
+  }
+
+  .right-sidebar {
+    border-inline-start: 1px solid var(--sl-color-hairline);
+  }
+
+  .main-pane {
+    --sl-content-margin-inline: auto 0;
+    order: 1;
+    flex: 1;
+  }
+}
+</style>

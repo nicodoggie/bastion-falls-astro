@@ -1,5 +1,5 @@
 import { defineCollection } from "astro:content";
-import { docsLoader, i18nLoader } from "@astrojs/starlight/loaders";
+import { i18nLoader } from "@astrojs/starlight/loaders";
 import { docsSchema, i18nSchema } from "@astrojs/starlight/schema";
 import { ItemDataSchema, SpellDataSchema } from "@bastion-falls/5e-schema-zod";
 import { glob } from "astro/loaders";
@@ -21,7 +21,10 @@ const extensions = Object.fromEntries(
 
 export const collections = {
   docs: defineCollection({
-    loader: docsLoader(),
+    loader: glob({
+      base: "./src/content/docs",
+      pattern: "**/[^_]*.{markdown,mdown,mkdn,mkd,mdwn,md,mdx,lensmap}",
+    }),
     schema: docsSchema({ extend: docsExtension }),
   }),
   i18n: defineCollection({

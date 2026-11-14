@@ -1,0 +1,152 @@
+version: v1
+frontmatter:
+  title: "Threads: Northern Maltreks"
+  tags:
+    - threads
+nodes:
+  - full_text: |-
+      ## Regional Frame
+
+      The Northern Maltreks are a political hinterland administered by the Duchy of Malthrek but valuable
+      for mines, mineral deposits, foundries, glasswork, and routes into deeper volcanic workings.
+      Reformist influence here can put economic pressure on the Duchy and Crown without requiring the
+      region itself to become a prestigious political center.
+
+      The region's basalt, silica-rich rhyolite, sulfurous vents, hydrothermal fissures, and metal
+      sulfides support [cubifabrids](../../../species/cubifabrid.mdx). Present-day communities have not
+      forgotten the animals. They gather abandoned cubesmith middens, salvage naturally cooled shell, and
+      work bismuth, refractory ceramic, ventglass, and sharp silica seams. Current naturalists and
+      archaeologists are instead rediscovering the scale and complexity of the Kalassarian relationship
+      with them.
+  - full_text: |-
+      ## Reformist Expansion
+
+      The Reformists entered the northern region for several overlapping reasons:
+
+      The cubifabrids were not the original purpose of the operation. Reformists encountered Kalassarian
+      vent sites while extending their political, extractive, and subterranean work. They then recognized
+      the alchemical potential of the ingot womb and began a new, opportunistic series of experiments.
+    connections:
+      - full_text: |-
+          place agents near mine owners, local officials, clergy, militia, assay offices, and economically
+          important families;
+      - full_text: gain leverage over mineral extraction and transport;
+      - full_text: continue identifying and abducting magically gifted humans for organ extraction;
+      - full_text: |-
+          investigate the northern drow captive found through the Castle Malthrek operation and determine
+          whether drow settlements or deeper routes exist beneath the mountains.
+  - full_text: |-
+      ## Missing People
+
+      Families are beginning to connect disappearances that previously looked like mining accidents,
+      voluntary departures, animal attacks, or ordinary mountain hazards. Possible victims include:
+
+      Human organ mining remains the established operation and a central reason for the disappearances.
+      Cubifabrid extraction is a recent extension of the same logic, not its cause or replacement.
+    connections:
+      - full_text: |-
+          magically gifted miners, healers, glassworkers, prospectors, and children selected for human organ
+          extraction;
+      - full_text: local guides forced to trace old workings or possible drow routes;
+      - full_text: midden gatherers and shellworkers who saw Reformist movement around a restricted vent;
+      - full_text: relatives who disappeared while searching for earlier victims;
+      - full_text: workers recruited into Reformist service and prevented from leaving.
+  - full_text: |-
+      ## The Warding Ingotback
+
+      Searchers approaching the relevant vent complex encounter an angry ingotback warder. Miners are
+      likely to call it an **alpha** and assume it killed or carried off the missing people. Its behavior
+      should contradict that reading:
+
+      The current preferred cause is that Reformists captured a foraging adult for live ingot-womb
+      experiments and injured or displaced the remaining family. This gives the warder specific grounds
+      for hostility and creates two simultaneous family searches: local people seek relatives taken by the
+      Reformists, while the warder protects or searches for its own family member.
+
+      The parallel should remain behavioral rather than sentimentalized. The warder need not become tame
+      or humanlike. Returning the captive, retreating from the nursery boundary, or directing aggression
+      toward the actual captors may change its priorities without making it an ally.
+    connections:
+      - full_text: it defends a boundary rather than hunting outward;
+      - full_text: it uses molten casting to seal approaches and separate intruders from the nursery route;
+      - full_text: it breaks pursuit when people retreat beyond the family territory;
+      - full_text: it bears recent tool or spell wounds;
+      - full_text: |-
+          worked cubifabrid shell, repeated humanoid transit, or altered vent chemistry has taught it to
+          treat approaching people as threats.
+  - full_text: |-
+      ## Kalassarian Sites
+
+      Golden Age cubifabrid practice was a mixed economy:
+
+      Modern archaeology will preserve contradictory evidence because different sites represent different
+      practices and periods. Possible finds include a tended midden, shellworking floor, hunter camp,
+      alchemical laboratory, ritual cubesmith image, and an enclosure that could initially be interpreted
+      as a sanctuary, livestock pen, laboratory, or prison. Some structures attributed to Kalassarian
+      builders may incorporate cubifabrid-made walls or ancestral shells. Later communities may have
+      reused the same sites without preserving their original explanation.
+
+      Local ecological and craft knowledge should not be treated as a scholarly discovery. The research
+      team's contribution is connecting living practices and material knowledge to Kalassarian texts,
+      archaeological remains, comparative anatomy, and the historical alchemical economy. Local gatherers
+      and craftspeople should be credited as collaborators rather than used as picturesque informants.
+    connections:
+      - full_text: tended vents and provisioned mineral aggregates;
+      - full_text: collection of naturally purged middens;
+      - full_text: salvage of naturally cooled shell;
+      - full_text: illegal or semi-illegal womb-cutting;
+      - full_text: early, uncommon attempts at captive biological refineries.
+  - full_text: |-
+      ## Reformist Experiments
+
+      The northern facility can expose two chronologically distinct operations:
+
+      The Reformists may hope that the organ's ability to separate, purify, stabilize, and crystallize
+      matter can solve problems in their human organ trade. Proposed goals include preserving extracted
+      gifts, removing incompatibilities from grafts, concentrating diffuse magic into transplantable
+      forms, or imposing order on aberrant transformations. These are experimental intentions, not
+      established successes.
+    connections:
+      - full_text: 1. an established, practiced surgical operation for extracting organs from magically gifted humans;
+      - full_text: |-
+          2. a newer and rougher experimental area involving a captive cubifabrid, Kalassarian apparatus,
+          mineral feeding trials, and attempts to preserve or reproduce ingot-womb function.
+  - full_text: |-
+      ## Drow Lead
+
+      The drow investigation and cubifabrid investigation overlap geographically but should not be
+      collapsed without later evidence. The drow need not have built the Kalassarian sites, controlled
+      cubifabrids, or created the ingot-womb work. The Reformists are pursuing several opportunities
+      through the same deep routes.
+
+      Keep open:
+    connections:
+      - full_text: the identity, origin, and present status of the northern drow captive;
+      - full_text: whether a current drow settlement, traveling group, or deeper passage exists;
+      - full_text: what Castle Malthrek's Reformists knew before the northern search began;
+      - full_text: whether drow communities know about the Kalassarian sites or cubifabrid ecology;
+      - full_text: whether the Reformists have made contact, taken additional captives, or only found traces.
+  - full_text: |-
+      ## Encounter Baseline
+
+      The warder is the first and strongest warning, not necessarily a creature the party must kill before
+      entering the site. Continuing into the nursery can bring additional family members into the
+      encounter and make both the tactical and moral consequences worse.
+    connections:
+      - full_text: "Warding ingotback: CR 8"
+      - full_text: "Foraging ingotback adult: CR 6"
+      - full_text: "Armored ingotback subadult: CR 4"
+      - full_text: "Cubesmith adult: CR 5"
+      - full_text: |-
+          Younger juveniles span noncombatant young through lower-CR older juveniles and do not require a
+          dedicated stat block until play needs one.
+  - full_text: "## Open Hooks"
+    connections:
+      - full_text: Which missing local first gives the disappearances a pattern the party can follow?
+      - full_text: Who leads the naturalist and archaeological team, and which local experts join it?
+      - full_text: Which Kalassarian site is being reused by the Reformists?
+      - full_text: How much of the captured cubifabrid and human extraction facility remains operational when found?
+      - full_text: What evidence reveals the human organ-mining operation before the newer cubifabrid work?
+      - full_text: Can the captured foraging adult be returned alive, and how does the warder respond?
+      - full_text: Which Reformist official authorized the northern experiments?
+      - full_text: What, if anything, has the drow investigation already found?

@@ -30,6 +30,26 @@ test("rewrites link nodes relative to the current filename", () => {
   assert.equal(updates.get("url"), "/help/learning/world/timeline/");
 });
 
+test("rewrites Lensmap source links with query and fragment intact", () => {
+  const plugin = satteriRewriteLinks();
+  const link = {
+    type: "link",
+    url: "elven-boons.lensmap?view=notes#markmap",
+  } as const;
+  const { ctx, updates } = createContext(
+    pathToFileURL(
+      "/site/src/content/docs/world/notes/the-vengeful/threads/travertines.lensmap",
+    ),
+  );
+
+  plugin.link(link, ctx);
+
+  assert.equal(
+    updates.get("url"),
+    "/world/notes/the-vengeful/threads/elven-boons/?view=notes#markmap",
+  );
+});
+
 test("rewrites markdown links inside markmap code fences from file URLs", () => {
   const plugin = satteriRewriteLinks({
     mappings: [{ from: "world/languages", to: "/languages" }],

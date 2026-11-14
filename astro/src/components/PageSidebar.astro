@@ -1,27 +1,45 @@
 ---
 import MobileTableOfContents from "@astrojs/starlight/components/MobileTableOfContents.astro";
 import TableOfContents from "@astrojs/starlight/components/TableOfContents.astro";
+import LiveInspector from "@lensmap/starlight/components/LiveInspector.astro";
+import MobileThoughts from "@lensmap/starlight/components/MobileThoughts.astro";
+import SidebarShell from "@lensmap/starlight/components/SidebarShell.astro";
 import FantasyCalendar from "./FantasyCalendar.astro";
 import MobilePageSidebarInfo from "./MobilePageSidebarInfo.astro";
 import PageSidebarInfo from "./PageSidebarInfo.astro";
 
-const { toc } = Astro.locals.starlightRoute;
+const { entry, toc } = Astro.locals.starlightRoute;
+const isMap = entry.filePath?.endsWith(".lensmap");
 ---
 
-{toc && (
-  <>
-    <div class="lg:sl-hidden">
-      <MobilePageSidebarInfo />
-      <MobileTableOfContents />
+{isMap ? (
+  <SidebarShell>
+    <MobilePageSidebarInfo slot="mobile-panels" />
+    <MobileThoughts slot="mobile-inspector" />
+    {toc && <MobileTableOfContents slot="mobile-toc" />}
+    <div slot="context-panels">
+      <FantasyCalendar />
+      <PageSidebarInfo />
     </div>
-    <div class="right-sidebar-panel sl-hidden lg:sl-block">
-      <div class="sl-container">
-        <FantasyCalendar />
-        <PageSidebarInfo />
-        <TableOfContents />
+    <LiveInspector slot="inspector" />
+    {toc && <TableOfContents slot="toc" />}
+  </SidebarShell>
+) : (
+  toc && (
+    <>
+      <div class="lg:sl-hidden">
+        <MobilePageSidebarInfo />
+        <MobileTableOfContents />
       </div>
-    </div>
-  </>
+      <div class="right-sidebar-panel sl-hidden lg:sl-block">
+        <div class="sl-container">
+          <FantasyCalendar />
+          <PageSidebarInfo />
+          <TableOfContents />
+        </div>
+      </div>
+    </>
+  )
 )}
 
 <style>

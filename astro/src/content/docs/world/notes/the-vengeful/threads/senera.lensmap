@@ -1,0 +1,82 @@
+version: v1
+frontmatter:
+  title: "Threads: Senera"
+  tags:
+    - threads
+nodes:
+  - full_text: |-
+      This thread contains planning of the overarching Seneran issues that must be resolved. This way,
+      we don't have to go pecking through the various local threads pages for them.
+  - full_text: "# Seneran Open Threads"
+    connections:
+      - full_text: "## Reformist Goals"
+        connections:
+          - full_text: |-
+              Before anything else, I think that the top-level of Reformism is doing something crazy here. It's
+              not just making the Senerans stupid with their food or whatever else. Even the most adherent
+              followers are already stupefied. They're acting on commands given them through Elder Brains, and
+              also the basest of their lusts and desires.
+            connections:
+              - full_text: |-
+                  This means, the real top-level Reformists are not here. People like Father Dunweather are aware
+                  of people above them, which is why he acted the way he did when Emily acted superior, as well as
+                  her possession of a yellow Orb of Absorption.
+                connections:
+                  - full_text: These absorption orbs may actually be more important at a later campaign.
+          - full_text: "Seneran Reformist missionaries would have been given cathetical instructions:"
+            connections:
+              - full_text: "General instructions:"
+                connections:
+                  - full_text: Prime the populace for conversion
+                  - full_text: Topple hierarchies that resist
+                  - full_text: Isolate each polity, perhaps create enmity where fractures exist
+              - full_text: |-
+                  To pursue and accomplish the general goals, they were instructed to target institutional
+                  establishments
+                connections:
+                  - full_text: Monarchy
+                  - full_text: Peerage
+                  - full_text: Clergy
+                  - full_text: Guilds
+                  - full_text: Rebellions
+      - full_text: "## The Elven Boons"
+        connections:
+          - full_text: Given by the Archfey to the diaspora to offer protection
+          - full_text: "These could either be:"
+            connections:
+              - full_text: Given to the Hicks as recompense for lands
+              - full_text: Given to the Hicks as a part of a larger deal that includes the lands
+              - full_text: Taken from the fey folk as spoils of war
+          - full_text: What broke the Emerald Shield?
+            connections:
+              - full_text: Maybe the Kalassarians during their conquest?
+      - full_text: "## First Elven Conflict"
+        connections:
+          - full_text: Were the Elven Boons given to the Hicks before or after this?
+          - full_text: Who are causing which tensions?
+            connections:
+              - full_text: Children of the Crone, maybe?
+                connections:
+                  - full_text: They could be manipulating one or more entities
+              - full_text: High Elves
+                connections:
+                  - full_text: |-
+                      They do have a tendency for at least "soft racism", but certain
+                      events could perhaps radicalize them.
+              - full_text: Hicks
+                connections:
+                  - full_text: They might be angry about encroachment
+          - full_text: Was it really split between Elves vs Hicks?
+            connections:
+              - full_text: |-
+                  Memory bottle in the Ear of Surrey gives the possibility that there might be elves that
+                  were allied with some humans
+      - full_text: "## Second Elven Conflict / Elven Genocide"
+        connections:
+          - full_text: Are these two the same thing?
+      - full_text: "## Bramsgate"
+      - full_text: "## Hags"
+        connections:
+          - full_text: "### Children of the Crone"
+          - full_text: "### Children of the Coven"
+  - full_text: "# First Elven Conflict"

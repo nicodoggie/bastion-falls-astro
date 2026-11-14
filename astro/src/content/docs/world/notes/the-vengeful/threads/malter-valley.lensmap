@@ -1,0 +1,66 @@
+version: v1
+frontmatter:
+  title: "Threads: Malter Valley"
+  tags:
+    - threads
+nodes:
+  - full_text: "# Locations"
+    connections:
+      - full_text: |-
+          ## [Western Lowlands](../../../locations/western-lowlands.mdx)
+
+          The Western Lowlands are a region of hills and valleys to the south of the
+          western arm of the Maltreks, and west of the Ranterg Mountains. Known for their
+          cheeses and alcoholic beverages, the region is important to the inland trade
+          routes that connect the Maltreks to the Southern Plains and the Ranterg Range.
+        connections:
+          - full_text: "### [Malterdale](../../../locations/malterdale.mdx)"
+            connections:
+              - full_text: |-
+                  #### [Fort Malterdale](../../../locations/fort-malterdale.mdx)
+
+                  Within Fort Malterdale, is a text regarding the History of Malterdale itself,
+                  including the Fort and its defenses. It includes a translated fragment of a
+                  Kalassarian text about the Green Lord.
+
+                  > ...uncovered strange artefacts with inscriptions in strange writing. Thought
+                  > to be written in the tongue of the Hicks from 500 to 600 years prior, they
+                  > mention that some of their cousin tribes have began to worship a god of the
+                  > eldalok tribe called the Green Lord...
+                  >
+                  > ...caused great conflict... protections were... kinslaying
+                connections:
+                  - full_text: "##### The [Battlement Inn](../../../locations/battlement-inn.mdx)"
+                    connections:
+                      - full_text: Unrestored tower
+                        connections:
+                          - full_text: Stained glass window with an image of the Green Lord Oberon
+              - full_text: "#### [Port Sera-by-Malterdale](../../../locations/port-sera-by-malterdale.mdx)"
+              - full_text: "#### [Malterford](../../../locations/malterford.mdx)"
+  - full_text: "# Persons of Interest"
+    connections:
+      - full_text: Malterdale House
+        connections:
+          - full_text: Viscount Malterdale
+          - full_text: Lady Malterdale
+          - full_text: Mulsum Malterdale
+          - full_text: Branum Malterdale
+          - full_text: Branrum Malterdale
+            connections:
+              - full_text: "Friends with:"
+                connections:
+                  - full_text: John Malthrek
+                  - full_text: Andrew Taminok
+              - full_text: "Has a crush on:"
+                connections:
+                  - full_text: Alice
+                    connections:
+                      - full_text: "Children:"
+                        connections:
+                          - full_text: Cassie
+  - full_text: "# Items of Interest"
+    connections:
+      - full_text: The Book of the Archfey
+        connections:
+          - full_text: Found in the library of [Fort Malterdale](../../../locations/fort-malterdale.mdx)
+      - full_text: Shards of the Emerald Shield of Spring

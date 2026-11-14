@@ -36,7 +36,7 @@ export function rewriteDocsUrl(
 
 export function toDocsUrl(url: string, trailingSlash?: boolean) {
   let out = url.replace(/\\/g, "/");
-  out = out.replace(/\.mdx?$/, "");
+  out = out.replace(/\.(?:mdx?|lensmap)$/, "");
   out = out.replace(/\/index$/, "/");
   if (!out.startsWith("/")) out = `/${out}`;
   if (trailingSlash && !out.endsWith("/")) out = `${out}/`;

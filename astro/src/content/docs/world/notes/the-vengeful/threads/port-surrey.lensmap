@@ -1,0 +1,175 @@
+version: v1
+frontmatter:
+  title: "Threads: Port Surrey"
+  tags:
+    - threads
+nodes:
+  - full_text: "# Events"
+    connections:
+      - full_text: "## Execution of the Crew of the Principium"
+        connections:
+          - full_text: scheduled to be executed on 1275-09-15
+          - full_text: the crew is currently in [The Splits](../../../locations/admiraltys-helm.mdx)
+          - full_text: |-
+              the Governor of Sanery is representing the Apgarian Confederacy in the Treaty
+              of Turain Organization meeting currently underway in the Admiralty's Helm.
+              This is strange for two reasons:
+            connections:
+              - full_text: |-
+                  the Apgarian government had not cared about the fate of the Principium until
+                  now.
+              - full_text: |-
+                  A governor of a province is not usually chosen to attend a meeting of this
+                  sort.
+                connections:
+                  - full_text: Usually members of the Apgarian Diplomatic Corps attend such meetings.
+                  - full_text: |-
+                      This person being the governor of Sanery suggests that this may be a
+                      Reformist ploy to gain an advantage over the Hags of Hama and La
+                      Camaraderie.
+          - full_text: |-
+              Edmar Pritchett, a Seneran diplomat that attempted to investigate Raibon
+              Island recently, reported a number of concerns to the Treaty of Turain
+              Organization, including:
+            connections:
+              - full_text: The Hags of Hama, and their willingness to host a TOTO delegation
+              - full_text: Actions of the Reformists in the island
+              - full_text: Potential Mehicanian involvement with the Free Theater
+              - full_text: Paula Abdul's involvement in the death of Helene Nise
+      - full_text: "## Treaty of Turain Organization Meeting"
+        connections:
+          - full_text: |-
+              A Special Meeting of the ToTO was called by the Seneran State invoked under
+              Article X Section 2.4 of the Treaty of Turain Organization.
+            connections:
+              - full_text: "Who:"
+                connections:
+                  - full_text: Peregrin Moorcock, Chief Ambassador of the Royal Seneran Diplomatic Corps
+                  - full_text: Edmar Pritchett, member of the Royal Seneran Diplomatic Corps
+              - full_text: "What: Senera wishes to raise the following issues:"
+                connections:
+                  - full_text: 1. The recent magical re-emergence of the Town of Hama,
+                  - full_text: |-
+                      2. The rise of the Hags of Hama and their alleged connection with known and
+                      suspected pirate groups in and around the area.
+                  - full_text: |-
+                      3. Apgarian military funding of La Camaraderie, which may be tantamount to
+                      violations of
+                      [Article IX](../../../novelty/treaty-of-turain.mdx#article-ix).
+                  - full_text: |-
+                      4. If issue 3 proves true, then the Apgarian Confederacy may be in violation
+                      of [Article XI](../../../novelty/treaty-of-turain.mdx#article-xi) of
+                      the Treaty as well. As agents of the Apgarian state, La Camaraderie has
+                      been undermining Senera's role as *Arbiter of the Seas* by performing
+                      operations that led to the sinking of many Seneran patrols in the
+                      Sarmatian Sea.
+                  - full_text: "5. In order to address the issues Senera wishes to:"
+                    connections:
+                      - full_text: |-
+                          1. deploy a special multinational force in order to investigate
+                          violations to Maritime Law as performed by this new group.
+                      - full_text: |-
+                          2. if any of the accusations prove true, a multinational group consisting
+                          of Mehicanian, Seneran and Poasan agents, observed by Apgarian forces,
+              - full_text: |-
+                  The Mehicanian delegation wishes to reiterate a report that former members
+                  of the Illustrados was operating in the area. They similarly made a request
+                  prior to this meeting to investigate. This may be the perfect opportunity
+                  for them as well.
+              - full_text: |-
+                  The Poasan delegation has no immediate concerns, but wish to take part in
+                  the delegation sent to the Town of Hama. They cannot commit troops however,
+                  as troops are currently focused on retaking its Northeastern corridor.
+              - full_text: "the Apgarian delegation would like to respond thusly:"
+                connections:
+                  - full_text: |-
+                      They would like to reiterate that La Camaraderie de la Mer is definitely
+                      *not* affiliated with the Apgarian government. In fact, they would like to
+                      take advantage of this request by the Seneran government to take action
+                      against La Camaraderie de la Mer themselves as a part of a joint military
+                      response.
+                  - full_text: |-
+                      Many members of La Camaraderie, including those of the Principium, are
+                      however, citizens of Apgar, and must be tried and incarcerated in Apgarian
+                      facilities.
+                  - full_text: |-
+                      They request that members of Principium be released to the Apgarian
+                      Confederacy and be tried according to their rules.
+                  - full_text: |-
+                      Separate from the requested military action, on the matter of the Town of
+                      Hama, they agree to a multinational delegation to be sent to Raibon
+                      Island, with the proviso that they limit their security forces to at most
+                      4 person per civilian member, with a maximum of 4 civilian individuals per
+                      member state in attendance.
+                  - full_text: |-
+                      The Apgarian Government has recently heard that there is evidence of
+                      religious persecution in Port Surrey and Tidemark. That members of the
+                      Reformed Church of the Divine Masochist are being targeted by murders.
+                      They denounce such actions, and file protest under
+                      [Article XVIII](../../../novelty/treaty-of-turain.mdx#article-xviii).
+                      They assert that some individuals are Sanerian, and thus protected under
+                      Treaty of Turain statutes.
+      - full_text: "## Reformist Massacre"
+      - full_text: "## Northcross Vegetables"
+  - full_text: "# Locations"
+    connections:
+      - full_text: "## [Port Surrey-on-the-Brams](../../../locations/port-surrey-on-the-brams.mdx)"
+        connections:
+          - full_text: "### Central District"
+            connections:
+              - full_text: "#### Eastonton Estate"
+              - full_text: "#### Cathedral of the Angel of Civilization in Surrey"
+          - full_text: "### Shipyards"
+          - full_text: "### Northcross District"
+      - full_text: "## Admiralty's Helm"
+        connections:
+          - full_text: |-
+              ### Pre-Kalassarian Sites and Relics
+
+              We need
+          - full_text: "### Kalassarian Sites and Relics"
+          - full_text: "### The Splits"
+  - full_text: "# Persons of Interest"
+    connections:
+      - full_text: "## Bishop of Surrey"
+      - full_text: "## [Sister Agatha Thralvig](../../../characters/agatha-thralvig.mdx)"
+      - full_text: |-
+          ## Crew of the Principium
+
+          Until recently, there was no definite date set for the execution of the crew of
+          the Principium. However, because of the escape of one of the members (which was
+          not publicized), a date was announced in an attempt to pull the escapee from
+          hiding, or similarly, to spur La Camaraderie into action.
+        connections:
+          - full_text: Henri Buskier, Weapons Master
+          - full_text: Remi Manseur, Navigator/Cartographer
+          - full_text: Korinne Duvague, Helmsman
+          - full_text: Rhodes Bentayga, Bosun
+      - full_text: "## Treaty of Turain Organization Representatives"
+        connections:
+          - full_text: "### Apgarian Confederacy"
+            connections:
+              - full_text: Gavriel Monteplier, Governor of [Sanery](../../../locations/sanery.mdx)
+          - full_text: "### Poasah"
+            connections:
+              - full_text: |-
+                  [Samantha Ardenne](../../../characters/samantha-ardenne.mdx), a member of
+                  [the Thirteen](../../../organizations/the-thirteen.mdx).
+          - full_text: "### Mehicania"
+            connections:
+              - full_text: An Illustrados
+          - full_text: "### Senera"
+            connections:
+              - full_text: Lord High Admiral Surrey
+          - full_text: "### Freeholds"
+            connections:
+              - full_text: Rigatona
+              - full_text: Tamar
+              - full_text: Uyama
+              - full_text: Turain
+      - full_text: |-
+          ## Edmar Pritchett
+
+          Edmar Pritchett was a member of The Royal Seneran Diplomatic Corps. He, and a
+          companion were
+      - full_text: "## Sebastian Browning"

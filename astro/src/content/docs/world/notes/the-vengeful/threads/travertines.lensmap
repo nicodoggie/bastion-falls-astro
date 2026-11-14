@@ -1,0 +1,149 @@
+version: v1
+frontmatter:
+  title: "Threads: Travertines"
+  tags:
+    - threads
+nodes:
+  - full_text: "# Events"
+    connections:
+      - full_text: |-
+          [Luke Malthrek](../../../characters/luke-malthrek.mdx)'s Wedding to
+          [Pallia Travertine](../../../characters/pallia-travertine.mdx)
+        connections:
+          - full_text: "Visitors:"
+            connections:
+              - full_text: The Crown Prince Marlion Dragonheart
+              - full_text: The Duchess Antoinette Malthrek nee Thralmal
+              - full_text: Marchioness Maria Rannek
+              - full_text: "[Gwyniviere Rannek](../../../characters/gwyniviere-rannek.mdx)"
+              - full_text: "[Mark Malthrek](../../../characters/mark-malthrek.mdx)"
+              - full_text: "[John Malthrek](../../../characters/john-malthrek.mdx)"
+              - full_text: Branum Malterdale
+              - full_text: "[Branrum Malterdale](../../../characters/branrum-malterdale.mdx)"
+          - full_text: "Minister: Father Charles Renaldi"
+          - full_text: The wedding between these two no longer happened
+            connections:
+              - full_text: Pallia Travertine was killed by Tiphanie. She was Reformist and a Hag
+                connections:
+                  - full_text: Connected to the [Children of the Crone](../../../characters/children-of-the-crone.mdx)
+              - full_text: Charles Renaldi was Reformist as well, killed by Minfilia
+              - full_text: |-
+                  Tiphanie asked the Hags, Minfilia asked Mystine about people that might
+                  marry Luke
+                connections:
+                  - full_text: |-
+                      Luke was instead married to [Katalin Helsinki](../../../characters/katalin-helsinki.mdx)
+                      as arranged by [Mystine Nightingale](../../../characters/mystine-nightingale.mdx)
+  - full_text: "# Locations"
+    connections:
+      - full_text: "## [The Maltreks](../../../locations/the-maltreks.mdx)"
+        connections:
+          - full_text: "### [Travertines](../../../locations/travertines.mdx)"
+          - full_text: "### [Thralmals](../../../locations/thralmals.mdx)"
+            connections:
+              - full_text: Sacred pools
+                connections:
+                  - full_text: site of the mamaltrenok healers
+                    connections:
+                      - full_text: hidden underneath Kalassarian ruins
+                        connections:
+                          - full_text: |-
+                              hidden within caves and deep pools that are considered dangerous
+                              by locals
+                      - full_text: |-
+                          someone with truesight might be able to see the spirits that surround
+                          the Thralmals.
+                  - full_text: can remove certain curses, blindness, skin diseases, burns, poisoned
+                  - full_text: something about this carries the "veil" that keeps the Fey inside Senera
+                    connections:
+                      - full_text: or is it meant to keep things out?
+                        connections:
+                          - full_text: |-
+                              could it be that any _extraplanar_ beings are also being kept away by
+                              the "veil"?
+                          - full_text: |-
+                              Angel could have been born into Senera in this way in an attempt by
+                              the Celestials to "circumvent" these restrictions.
+                      - full_text: Ethereal travel into Senera was also something that was restricted.
+              - full_text: Hot caves, used as saunas by dampening and steaming these hot caves
+              - full_text: Hags of the Mountains
+              - full_text: Hags of the Children of the Crone
+  - full_text: "# Persons of Interest"
+    connections:
+      - full_text: Malthrek House
+        connections:
+          - full_text: Duke Malthrek
+          - full_text: Duchess Antoinette Malthrek nee Thralmal
+            connections:
+              - full_text: Was recruited into being a reformist approximately 10 years ago
+              - full_text: Was found to have a Mind Flayer parasite in her brain
+                connections:
+                  - full_text: Angel's celestial blood was used to treat her
+          - full_text: Luke Malthrek
+            connections:
+              - full_text: About to marry Pallia Travertine
+                connections:
+                  - full_text: Married to Katalin Helsinki instead
+              - full_text: Was being groomed by his mother and Pallia to become Reformist
+              - full_text: Was found to have a Mind Flayer parasite in his brain
+          - full_text: Mark Malthrek
+            connections:
+              - full_text: Betrothed to Gwyniviere Rannek
+              - full_text: Connection with the reformists is unknown
+              - full_text: Was found to have a Mind Flayer parasite in his brain
+                connections:
+                  - full_text: Jessica's tainted celestial blood was used to treat him
+                    connections:
+                      - full_text: Jessica has lycanthropy, there was a chance of passing it on to Mark
+                      - full_text: Mark now has lycanthropy
+          - full_text: John Malthrek
+            connections:
+              - full_text: Apprenticed to Tiphanie
+              - full_text: Jessica is interested in him
+              - full_text: "Mission:"
+                connections:
+                  - full_text: |-
+                      Find out about the extent of his mother's involvement with the Reformist
+                      Church
+                    connections:
+                      - full_text: |-
+                          Mother was deeply involved with the reformists, however after extracting
+                          the Mind Flayer parasite from her brain, she lost 10 years of her memories.
+                      - full_text: |-
+                          Mother apparently gave the Reformists/Hags of the Children of the Crone
+                          access to the sacred pools of the Thralmals
+          - full_text: Matthew Malthrek
+            connections:
+              - full_text: Currently studying maritime cartography at the University of Thrantorbury
+              - full_text: Current status unknown
+      - full_text: |-
+          Clergy of the
+          [Congregation of the Angel of Civilization](../../../organizations/the-congregation-of-the-angel-of-civilization.mdx)
+        connections:
+          - full_text: Father Charles Renaldi
+          - full_text: Father Thrakel
+          - full_text: Sister Rislas
+          - full_text: Angel Rannek
+            connections:
+              - full_text: has 2 [Emerald Green Shards](#emerald-green-shard)
+          - full_text: John Malthrek
+            connections:
+              - full_text: as of 1275-09-11, is now the apprentice of Tiphanie
+              - full_text: received a Glamoured Studded Leather Armor from Lime
+              - full_text: |-
+                  mission is to figure out the extent of his mother's involvement with the
+                  Reformist Church
+  - full_text: "# Organizations"
+    connections:
+      - full_text: "## Hickland for Hicks"
+        connections:
+          - full_text: Donmar of the Narrow
+      - full_text: |-
+          ## Hags
+
+          The Western branches of the Hickland for Hicks are very disjointed and
+          unorganized. Due to their decentralized structure, these groups are composed of
+          few members and are not in communication with each other.
+  - full_text: "# Items of Interest"
+    connections:
+      - full_text: "## [The Elven Boons](elven-boons.lensmap)"

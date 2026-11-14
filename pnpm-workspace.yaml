@@ -26,6 +26,10 @@ trustLockfile: false
 blockExoticSubdeps: true
 strictDepBuilds: true
 minimumReleaseAgeExclude:
+  # First-party Lensmap releases explicitly adopted for the Vengeful thread migration.
+  - "@lensmap/starlight@0.3.0"
+  - "@lensmap/astro-loader@0.3.0"
+  - "@lensmap/document@0.3.0"
   # First-party fork: explicitly adopted release replaces the legacy Kingraph stack.
   - "@nicodoggie/kingraph@0.5.0"
   # Security fix: the maintained Expressive Code parent moves off selector-parser 6.

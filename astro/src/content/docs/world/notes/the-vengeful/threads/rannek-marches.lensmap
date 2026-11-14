@@ -1,0 +1,107 @@
+version: v1
+frontmatter:
+  title: "Threads: Rannek Marches"
+  tags:
+    - threads
+nodes:
+  - full_text: "# Locations"
+    connections:
+      - full_text: "## [Rannek Marches](../../../locations/rannek-marches.mdx)"
+        connections:
+          - full_text: "### [Port Mibram](../../../locations/port-mibram.mdx)"
+          - full_text: "### [Rannekford](../../../locations/rannekford.mdx)"
+          - full_text: "### [Rannek Delta](../../../locations/rannek-delta.mdx)"
+  - full_text: "# Vessels"
+    connections:
+      - full_text: "## [The Sea Crawler](../../../vehicles/the-sea-crawler.mdx)"
+        connections:
+          - full_text: Captain
+          - full_text: Trogdor, lookout
+          - full_text: Sandor
+  - full_text: "# Persons of Interest"
+    connections:
+      - full_text: Rannek Cathedral
+        connections:
+          - full_text: Bishop of Rannek [Magnus Bramok](../../../characters/magnus-bramok.mdx)
+          - full_text: Head Deacon [Rufus Kethmaris](../../../characters/rufus-kethmaris.mdx)
+          - full_text: "Healers:"
+            connections:
+              - full_text: "[Geir Slivertag](../../../characters/geir-slivertag.mdx)"
+              - full_text: "[Bramkarla Malkeeper](../../../characters/bramkarla-malkeeper.mdx)"
+              - full_text: "[Silo Gralsson](../../../characters/silo-gralsson.mdx)"
+          - full_text: Paladin of the Angel of Justice [Erik Malmann](../../../characters/erik-malmann.mdx)
+          - full_text: Sister of the Angel of Delight [Pira Tradewise](../../../characters/pira-tradewise.mdx)
+      - full_text: "[Rannek House](../../../families/rannek.mdx)"
+        connections:
+          - full_text: Marquess [Uther Rannek](../../../characters/uther-rannek.mdx)
+            connections:
+              - full_text: Currently quelling a rebellion in the Rannek Delta
+                connections:
+                  - full_text: |-
+                      Members of the Hickland for Hicks are currently destroying some of the
+                      flood control structures in the Delta, which are causing flooding in
+                      Maiden's Fields, which would eventually cause food security issues in
+                      Senera if left unchecked.
+          - full_text: Marchioness [Maria Rannek](../../../characters/maria-rannek.mdx)
+            connections:
+              - full_text: She and Gwyniviere will still be attending the wedding of Luke Malthrek.
+          - full_text: "[Gwyniviere Rannek](../../../characters/gwyniviere-rannek.mdx)"
+            connections:
+              - full_text: She paints portraits of Angel Rannek
+          - full_text: "Household Officers:"
+            connections:
+              - full_text: Seneschal [Sebastian Argras](../../../characters/sebastian-argras.mdx)
+              - full_text: "Court Wizards:"
+                connections:
+                  - full_text: Wizard Karsen Abjuration, 68
+                  - full_text: Wizard Ulfa Diviner, 70
+                  - full_text: Wizard Kethbjorn Evocation, 55
+                  - full_text: Wizard Sinigral, Transmuter, 69
+  - full_text: "## Children of the Crone and Maidenfeld Landholding"
+    connections:
+      - full_text: "### Established Constraints"
+        connections:
+          - full_text: |-
+              Seneran hags, including the Children of the Crone, cannot enter any Maidenfeld demesne.
+              The agreement's full wording remains unspecified.
+          - full_text: |-
+              Because the agreement uses the legal term *demesne*, its interpretation defaults to the
+              established Seneran legal meaning, unless an established Seneran convention or workaround
+              provides otherwise. Magical enforcement does not make a verbal agreement less binding.
+          - full_text: |-
+              The Maidenfelds held Maiden's Field before the large delta flood-control project, which took
+              place well after the War of Thyme and Fire. They invested heavily with access to Maiden's Bay
+              a condition of participation; the detailed terms remain unspecified.
+      - full_text: |-
+          ### Possible Motive and Earlier Absence
+
+          These are GM planning possibilities, not confirmed motives or knowledge established by the party.
+        connections:
+          - full_text: |-
+              The Children of the Crone may want something within Maidenfeld territory that the entry
+              prohibition prevents them from reaching. The desired object, place, or other interest is not
+              yet defined; it need not be the spice source or the hidden site of power.
+          - full_text: |-
+              This could give them a reason to support Mallow or another opponent of the Maidenfelds without
+              sharing that opponent's ultimate goals. Their deal with Mallow does not establish this motive
+              or a wider coordinated plan.
+          - full_text: |-
+              Explore whether the prohibition and a reliance on intermediaries explain their conspicuous
+              absence from the affair apart from their deal with Mallow. Absence alone is not proof of a
+              deliberate strategy.
+          - full_text: |-
+              Their objective might be to make the relevant land cease legally to be a Maidenfeld demesne,
+              rather than to breach the magical prohibition. Violence, occupation, or a holder's death would
+              not necessarily accomplish this if lawful Maidenfeld ownership continued.
+      - full_text: "### What Might They Plan Next?"
+        connections:
+          - full_text: |-
+              Might they seek lawful confiscation, forfeiture, or transfer of the relevant holding, using
+              allegations against the Maidenfelds or the continuing inquiry to advance that outcome?
+          - full_text: |-
+              With Mallow returned to childhood, might they seek another intermediary or another route to
+              the same legal result? Whether Mallow served such a strategy at all remains unconfirmed.
+          - full_text: What do they want to reach, and which holding's legal status would have to change?
+          - full_text: |-
+              Which authority or process could validly change that status, and would the resulting transfer
+              actually remove the prohibition? No particular procedure or successful loophole is settled.

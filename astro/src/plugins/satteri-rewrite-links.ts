@@ -48,7 +48,7 @@ interface SatteriRewriteLinksPlugin {
  * Rewrites Satteri markdown links to stable docs URLs.
  *
  * - Resolves relative links against the current source file location.
- * - Strips `.md`/`.mdx` and emits trailing-slash docs URLs.
+ * - Strips `.md`/`.mdx`/`.lensmap` and emits trailing-slash docs URLs.
  * - Also rewrites markdown links inside `markmap` code fences.
  * - Optional prefix mappings: [{ from: '/a', to: '/b' }].
  */

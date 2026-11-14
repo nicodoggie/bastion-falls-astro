@@ -1,0 +1,16 @@
+version: v1
+frontmatter:
+  title: "Threads: The Narrows"
+  tags:
+    - threads
+nodes:
+  - full_text: "# Persons of Interest"
+    connections:
+      - full_text: The Narrows action group
+        connections:
+          - full_text: Minfilia Diaz
+          - full_text: Oscar Savoy
+          - full_text: Cletus
+          - full_text: Phillip Vertin
+          - full_text: Murky Mabrams
+          - full_text: Phillipa Vertin Malthrek

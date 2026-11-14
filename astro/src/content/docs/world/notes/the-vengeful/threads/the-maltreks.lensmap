@@ -1,0 +1,110 @@
+version: v1
+frontmatter:
+  title: "Threads: The Maltreks"
+  tags:
+    - threads
+nodes:
+  - full_text: |-
+      At the discovery of the parasitic aberration in their mother's brain, Luke, Mark and John Malthrek
+      are concerned that their father
+      [Duke Ellington Malthrek](../../../characters/ellington-malthrek.mdx), and to a lesser extent, their
+      younger brother [Matthew](../../../characters/matthew-malthrek.mdx) might be similarly infested.
+      However, since their brother is currently in the
+      [University of Thrantorbury](../../../organizations/university-of-thrantorbury.mdx), their immediate
+      concern is that the Duke may be making decisions that would benefit the Reformists greatly.
+  - full_text: "***"
+  - full_text: |-
+      Is there a Hicklander presence?
+
+      Hicklander presence may be low. There may have been an early violent repression close to the castle.
+  - full_text: "***"
+  - full_text: |-
+      Is it completely overrun with Reformists?
+      : Yes. as it is, the local non-magical inhabitants are not directly affected.
+        they are not a "palatable" vessel for the parasites, but they are actively
+        dumbed-down by parasite eggs.
+      : In the castle itself, the Seneschal, the head maid, clergy and court wizards
+        all all Reformist now
+      : The staff may be Reformist, or at least feigning to be.
+      Do they still wear the trappings of Orthodoxy?
+      : Yes, as they still get some supplicants and envoys. They do not yet want to be obvert about their
+        presence, especially since they know that Crown Prince Marlion openly opposes them.
+      What do they know about the events in the Travertines?
+      : They know that Rislas (Adelaide), Germaine, Father Renaldi, Pallia Travertine,
+        Luke, Mark and Antoinette Malthrek, and a number of their followers are dead.
+      : In truth, only Germaine, Renaldi, Pallia and the random followers are dead. The others just don't
+        have the parasites anymore.
+  - full_text: "***"
+  - full_text: Funeral
+    connections:
+      - full_text: Because they think that members of the Ducal house are dead, a funeral is being planned.
+      - full_text: Duke Ellington is wearing grieving clothing.
+      - full_text: The entire city is in mourning as well. Non-critical work is suspended.
+      - full_text: |-
+          Reformist ministers are using this moment to spread their belief system to the general masses.
+          They find that many of the populace do have a distant fey ancestry. Distant enough that it's
+          weak. But this means there are a number of magic users without the tell-tale yellow eyes and
+          hair. Many are shorter and stockier.
+      - full_text: Baron Dunum Highbury is already in the castle with his son-in-law Fagus Malthrek.
+        connections:
+          - full_text: Highbury isn't Reformist, but Fagus became one after his wife cheated on him.
+          - full_text: |-
+              Highbury has been hoping to secure a match for Fagus with one of his adopted nieces as
+              reparation.
+          - full_text: |-
+              They came here not really for the funeral, but are staying since they found out. Their staff
+              are helping. These aren't Reformists mostly.
+  - full_text: Revolt
+    connections:
+      - full_text: |-
+          They're planning an open revolt against the Crown. They know the Crown Prince in involved with
+          the events at the Travertines, and they want to use it as a means to stir the Peerage into a
+          disarray.
+      - full_text: |-
+          They are inviting many of the minor nobility from non-Reformist aligned holdings to the Funeral,
+          so that they also have a chance to plant parasites or agents in their territories.
+  - full_text: "***"
+  - full_text: Encounter notes
+    connections:
+      - full_text: Many of the clerical reformists are CR 7-9
+      - full_text: Dark archons (Monk 6/Wiz 3 multiclass) are CR 8-10
+      - full_text: Court Wizards should be CR 5
+      - full_text: Maltreks Elite Knights should be CR 5
+      - full_text: Maltreks Guard Veterans should be CR 3
+      - full_text: Maltreks Soldiers CR 1/2-2
+      - full_text: |-
+          The Maltreks cell does not have a bishop present. Its local hierarchy answers through Father
+          Karam Dunweather.
+  - full_text: "***"
+  - full_text: |-
+      ## Reformist Hierarchy in the Maltreks
+
+      Father Karam Dunweather is the priest directing the Maltreks operation. He is not a bishop, but he
+      has enough authority to command the bearers, compromised court clergy, Dark Archons, and the
+      castle's Reformist household staff.
+    connections:
+      - full_text: "**Priest, CR 12**"
+        connections:
+          - full_text: Father Karam Dunweather
+      - full_text: "**Bearers of Relics, CR 11**"
+        connections:
+          - full_text: Lady Maribel Veyne, Bearer of the Cup
+          - full_text: Sir Aldric Torward, Bearer of the Sword
+          - full_text: Dame Elspeth Fenwick, Bearer of the Whip
+          - full_text: Crispin Mallow, projected Bearer of the Candle; actual rank unresolved
+      - full_text: "**Bearers of Emotions, CR 10**"
+        connections:
+          - full_text: Lady Oriana Greymark, Bearer of Fears
+          - full_text: Sir Bertram Ashwick, Bearer of Pain
+          - full_text: Tamsin Reed, Bearer of Sadness
+          - full_text: Oren Bell, Bearer of Joy
+  - full_text: "## Kitchen Staff"
+    connections:
+      - full_text: "Chef: Marie-Jean (Marjon)"
+      - full_text: "Sous Chef: Marston"
+      - full_text: null
+  - full_text: "## Hags of the Thralmals"
+    connections:
+      - full_text: Eileen
+      - full_text: Wren
+      - full_text: Zolin

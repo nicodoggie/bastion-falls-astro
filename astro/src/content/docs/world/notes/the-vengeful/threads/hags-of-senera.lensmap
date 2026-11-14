@@ -1,0 +1,30 @@
+version: v1
+frontmatter:
+  title: "Threads: The Hags of Senera"
+nodes:
+  - full_text: |-
+      “Hags of Senera” is a convenient collective label, not a single organization or coven like the
+      [Hags of Hama](../../../organizations/hags-of-hama.mdx). It encompasses the different groups of hags
+      that have travelled from the [Feywild](../../../locations/feywild.mdx) through the
+      [Realm Bridge](../../../novelty/the-realm-bridge.mdx).
+  - full_text: "## The Hags of Senera"
+  - full_text: "## The Faithful"
+    connections:
+      - full_text: |-
+          These hags are the ones who have formed a large closely-knit group of covens
+            that still hold to the traditions of the
+            [Children of the Coven](../../../organizations/children-of-the-coven.mdx)
+      - full_text: |-
+          They are children of the Mother, faithful hags who still recognize
+            [Baba Yaga](../../../characters/baba-yaga.mdx) as the Mother.
+      - full_text: |-
+          They wish to return to the Feywild and reconvene with the
+            [Baba Yaga](../../../characters/baba-yaga.mdx)
+  - full_text: "## The Adapted"
+  - full_text: "## The Children of the Crone"
+    connections:
+      - full_text: |-
+          These are hags that followed the
+            [False Crone](../../../characters/false-crone.mdx) to Thera to establish a
+            new foothold of power, in hopes of being able to rival the Baba Yaga
+            herself.
