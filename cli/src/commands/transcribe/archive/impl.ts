@@ -128,13 +128,15 @@ function redactPublicTranscript(text: string, manifest: PrivateRedactions): stri
   const redacted = redactTranscript(text, manifest);
   const unsafeLabels = findUnsafePublicSpeakerLabels(redacted.text);
   if (unsafeLabels.length > 0) throw new Error(`Unsafe public speaker label remains at line ${unsafeLabels[0]!.line}`);
-  if (/\[(?:channel|character|kind|block|source|review|chunk):/iu.test(redacted.text)) {
+  // A prose uncertainty annotation such as [Source: original ASR wording] is
+  // readable evidence, not a private source-event ID emitted by the renderer.
+  if (/\[(?:channel|character|kind|block|review|chunk):|\[source:\s*session_\d/iu.test(redacted.text)) {
     throw new Error("Unsafe private structural marker remains in public reconciliation");
   }
   return redacted.text;
 }
 
-async function readLegacyPublicTranscript(
+export async function readLegacyPublicTranscript(
   sessionDir: string,
   candidates: string[],
   manifest: PrivateRedactions,
@@ -193,33 +195,45 @@ export async function readStructuredPublicProjection(sessionDir: string, reconci
     const alignmentHandle = await openSafeSessionDirectory(sessionDir, alignmentDir);
     try {
       const alignmentRoot = `/proc/self/fd/${alignmentHandle.fd}`;
-      let combinedAlignment: ReturnType<typeof parseAlignmentResult>;
+      let alignments: Array<{ index: number; alignment: ReturnType<typeof parseAlignmentResult> }>;
       try {
         const alignmentNames = (await readdir(alignmentRoot, { withFileTypes: true }))
           .filter((entry) => entry.isFile() && isAlignmentArtifactName(entry.name))
           .map((entry) => entry.name)
           .sort((left, right) => left.localeCompare(right));
         if (alignmentNames.length === 0) throw new Error("alignment directory is empty");
-        const alignments = await Promise.all(alignmentNames.map(async (name) =>
-          parseAlignmentResult(JSON.parse(await readSafeSessionText(sessionDir, join(alignmentRoot, name))) as unknown)
+        alignments = await Promise.all(alignmentNames.map(async (name) =>
+          ({
+            index: Number(name.slice("session_".length, -".json".length)),
+            alignment: parseAlignmentResult(JSON.parse(await readSafeSessionText(sessionDir, join(alignmentRoot, name))) as unknown),
+          })
         ));
-        combinedAlignment = parseAlignmentResult({ version: 1, events: alignments.flatMap((alignment) => alignment.events) });
+        // Logical IDs are array positions, not arbitrary manifest STT indices.
+        // Without an explicit manifest mapping, only this index layout is safe.
+        if (alignments.some(({ index }, position) => index !== position)) {
+          throw new Error("Archive projection requires sequential STT alignment indices starting at zero");
+        }
       } catch (error) {
         throw new Error(`Missing or malformed authoritative alignment evidence: ${errorMessage(error)}`);
       }
 
       const chunks: CanonicalReconciliation[] = [];
-      for (const name of names) {
+      for (const [position, name] of names.entries()) {
         const chunkId = name.slice(0, -5);
         const chunkIndex = Number(chunkId.slice("session_".length));
+        if (chunkIndex !== position) throw new Error("Archive projection requires sequential logical chunk indices starting at zero");
+        const nextName = names[position + 1];
+        const nextChunkIndex = nextName === undefined ? Infinity : Number(nextName.slice("session_".length, -".json".length));
         let value: unknown;
         try { value = JSON.parse(await readSafeSessionText(sessionDir, join(reconciliationRoot, name))) as unknown; }
         catch (error) { throw new Error(`Malformed canonical reconciliation ${name}: ${errorMessage(error)}`); }
         const window = ChunkWindowSchema.parse((value as Record<string, unknown>)["chunk"]);
-        const windowAlignment = parseAlignmentResult({ version: 1, events: combinedAlignment.events.filter((event) => {
-          const midpoint = (event.globalStart + event.globalEnd) / 2;
-          return midpoint >= window.start && midpoint < window.end;
-        }) });
+        // Production assigns stable ordinals across the complete owned STT cohort
+        // before filtering by midpoint. Dropping boundary rows first shifts IDs.
+        // The last logical chunk can own multiple alignment files after tail merge.
+        const ownedAlignments = alignments.filter(({ index }) => index >= chunkIndex && index < nextChunkIndex);
+        if (ownedAlignments.length === 0) throw new Error(`Missing authoritative alignment evidence for ${chunkId}`);
+        const windowAlignment = parseAlignmentResult({ version: 1, events: ownedAlignments.flatMap(({ alignment }) => alignment.events) });
         const authoritativeSourceEvents: SourceEvent[] = selectOwnedAlignmentEvents(
           windowAlignment,
           chunkIndex,

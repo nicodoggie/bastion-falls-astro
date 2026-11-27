@@ -167,6 +167,18 @@ test("projects readable text with overlap, confidence, and no private fields", a
       assert.match(cleanText, /\[Hero\]/);
       assert.match(cleanText, /\[Player \/ character unknown\]/);
     } finally { await rm(cleanRoot, { recursive: true, force: true }); }
+    const annotated = canonicalFixture();
+    annotated.blocks[0]!.text = "Uncertain wording. [Source: original ASR wording]";
+    const annotatedRoot = await makeProjectionFixture(annotated);
+    try {
+      const annotatedText = await readStructuredPublicProjection(annotatedRoot, join(annotatedRoot, "reconciliation"));
+      assert.match(annotatedText, /\[Source: original ASR wording\]/u);
+    } finally { await rm(annotatedRoot, { recursive: true, force: true }); }
+    annotated.blocks[0]!.text = "Private marker [source:session_000:event_0000]";
+    const privateRoot = await makeProjectionFixture(annotated);
+    try {
+      await assert.rejects(() => readStructuredPublicProjection(privateRoot, join(privateRoot, "reconciliation")), /private structural marker/u);
+    } finally { await rm(privateRoot, { recursive: true, force: true }); }
   } finally { await rm(root, { recursive: true, force: true }); }
 });
 
@@ -213,15 +225,15 @@ test("projects readable text from canonical chunks whose source IDs restart per 
   await writeFile(join(root, "redactions.yaml"), "version: 1\nreviewed: true\naudio: []\ntranscripts: []\nspeakerLabels: neutralize\n");
 
   const first = canonicalFixture();
-  first.chunk = { id: "session_000", start: 0, end: 3 };
+  first.chunk = { id: "session_000", start: 1, end: 3 };
   first.blocks[0]!.text = "Readable first chunk.";
-  first.blocks[0]!.start = 0;
-  first.blocks[0]!.end = 1;
-  first.blocks[0]!.sourceEventIds = ["session_000:event_0000"];
+  first.blocks[0]!.start = 1;
+  first.blocks[0]!.end = 2;
+  first.blocks[0]!.sourceEventIds = ["session_000:event_0001"];
   first.blocks[1]!.text = "Readable first continuation.";
-  first.blocks[1]!.start = 1;
+  first.blocks[1]!.start = 2;
   first.blocks[1]!.end = 3;
-  first.blocks[1]!.sourceEventIds = ["session_000:event_0001"];
+  first.blocks[1]!.sourceEventIds = ["session_000:event_0002"];
 
   const second = canonicalFixture();
   second.chunk = { id: "session_001", start: 3, end: 6 };
@@ -236,8 +248,9 @@ test("projects readable text from canonical chunks whose source IDs restart per 
   await writeFile(join(root, "reconciliation", "session_000.json"), JSON.stringify(first));
   await writeFile(join(root, "reconciliation", "session_001.json"), JSON.stringify(second));
   await writeFile(join(root, "raw_transcription", "alignment", "session_000.json"), JSON.stringify({ version: 1, events: [
-    { text: "First alignment event", sourcePass: "stereo", globalStart: 0, globalEnd: 1, alternatives: [] },
-    { text: "First continuation event", sourcePass: "stereo", globalStart: 1, globalEnd: 3, alternatives: [] },
+    { text: "Outside the first logical window", sourcePass: "stereo", globalStart: 0, globalEnd: 1, alternatives: [] },
+    { text: "First alignment event", sourcePass: "stereo", globalStart: 1, globalEnd: 2, alternatives: [] },
+    { text: "First continuation event", sourcePass: "stereo", globalStart: 2, globalEnd: 3, alternatives: [] },
   ] }));
   await writeFile(join(root, "raw_transcription", "alignment", "session_001.json"), JSON.stringify({ version: 1, events: [
     { text: "Second alignment event", sourcePass: "stereo", globalStart: 4, globalEnd: 6, alternatives: [] },
@@ -247,6 +260,19 @@ test("projects readable text from canonical chunks whose source IDs restart per 
     const text = await readStructuredPublicProjection(root, join(root, "reconciliation"));
     assert.match(text, /Readable first chunk\./u);
     assert.match(text, /Readable second chunk\./u);
+  } finally { await rm(root, { recursive: true, force: true }); }
+});
+
+test("rejects nonsequential STT indices rather than assuming they equal logical chunk positions", async () => {
+  const root = await makeProjectionFixture(canonicalFixture());
+  const alignmentDir = join(root, "raw_transcription", "alignment");
+  await copyFile(join(alignmentDir, "session_000.json"), join(alignmentDir, "session_005.json"));
+  await rm(join(alignmentDir, "session_000.json"));
+  try {
+    await assert.rejects(
+      () => readStructuredPublicProjection(root, join(root, "reconciliation")),
+      /requires sequential STT alignment indices starting at zero/u,
+    );
   } finally { await rm(root, { recursive: true, force: true }); }
 });
 

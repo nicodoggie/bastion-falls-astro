@@ -31,6 +31,7 @@ const transcriptRuleSchema = z.object({
   id: z.string().min(1),
   ...intervalFields,
   replacement: z.enum(["[microphone identity check redacted]", "[private conversation redacted]"]),
+  exactText: z.string().refine((value) => value.trim().length > 0 && !/[\r\n]/u.test(value), "exact text must be nonempty and single-line").optional(),
 }).strict().superRefine((rule, ctx) => {
   if (!(timestampToSeconds(rule.end) > timestampToSeconds(rule.start))) {
     ctx.addIssue({ code: "custom", path: ["end"], message: "end must be after start" });
